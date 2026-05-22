@@ -1,0 +1,627 @@
+{
+    "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
+    "version": "1.0.0",
+    "generatedTime": 1779116020954,
+    "data": [
+        {
+            "type": "folder",
+            "name": "Sleeping-Font"
+        },
+        {
+            "type": "file",
+            "name": "about.html",
+            "size": 10978,
+            "hash": "b2399d8cf089950746d6d887455b793ebe291f43e92b2bff830a35d5c24002c6"
+        },
+        {
+            "type": "folder",
+            "name": "about_images_background"
+        },
+        {
+            "type": "file",
+            "name": "archive.html",
+            "size": 7335,
+            "hash": "c763af1dcb1d92115c9bbc655df29f6c9d8646752d6899604eb240ea19e2ce91"
+        },
+        {
+            "type": "file",
+            "name": "catalog.html",
+            "size": 14160,
+            "hash": "2c16987fa6422696e8c0ab531a550371911abc0515d597c45c63e7ba8645f2fc"
+        },
+        {
+            "type": "folder",
+            "name": "css"
+        },
+        {
+            "type": "folder",
+            "name": "fonts"
+        },
+        {
+            "type": "folder",
+            "name": "images"
+        },
+        {
+            "type": "file",
+            "name": "index.html",
+            "size": 8912,
+            "hash": "8ef2eaebb8897a171930e29b4ee753134eafc0368b9a3392080ae58695f331be"
+        },
+        {
+            "type": "folder",
+            "name": "js"
+        },
+        {
+            "type": "file",
+            "name": "krome_rubashok_perchatok.jpg",
+            "size": 99957,
+            "hash": "7f845409c52a86b30a5c0cc94b20b0f94ffda512d2f4f1f74affc54becb16832"
+        },
+        {
+            "type": "file",
+            "name": "krubashkam.jpg",
+            "size": 75228,
+            "hash": "0625d9058a370702f5f83ceb6f57ac28d73c3eff0441c4c9abcff3279712e49e"
+        },
+        {
+            "type": "file",
+            "name": "privacy.html",
+            "size": 9442,
+            "hash": "4508b972b22342f6143f4a21249edbcbfcc659608fbbd0744a2aff953f290725"
+        },
+        {
+            "type": "file",
+            "name": "product.html",
+            "size": 10707,
+            "hash": "4d9c831b6e8b196ab03276f40bf511bb23d0f4c6eeedad81023156b198530f21"
+        },
+        {
+            "type": "folder",
+            "name": "simple-monologue-font"
+        },
+        {
+            "type": "file",
+            "name": "terms.html",
+            "size": 5843,
+            "hash": "fbdd6128e0ab08226daf99aa01a05f74bc970cc056f4aa7a789af372528cc654"
+        },
+        {
+            "type": "file",
+            "name": "Sleeping-Font/Read-Me-BF69cfcbed2f0b8.txt",
+            "size": 199,
+            "hash": "dd56066c69c903698395c4bc83bc221d99a049318f1ac3362f8a4233114b0d4e"
+        },
+        {
+            "type": "file",
+            "name": "Sleeping-Font/Sleeping-BF69cfcbed3cf83.otf",
+            "size": 13744,
+            "hash": "af63dda7890798c486fcb1300d4b43e85b0e0b66bc3d46d0be6033a9017db60c"
+        },
+        {
+            "type": "file",
+            "name": "about_images_background/photo_2026-05-08_17-18-58.jpg",
+            "size": 251996,
+            "hash": "064b630baddb2348973d4f63ab29d9a6d36bef28b091f906926c116d37577242"
+        },
+        {
+            "type": "file",
+            "name": "about_images_background/photo_2026-05-08_17-19-11.jpg",
+            "size": 156608,
+            "hash": "d202af9a848672884adba3796cac12eda7e3e02214c5759950f443970b83ef78"
+        },
+        {
+            "type": "file",
+            "name": "about_images_background/photo_2026-05-08_17-19-08.jpg",
+            "size": 145313,
+            "hash": "453a1db56691a485d1f04032da9ab4cda0fc1b0688f110ee8c063330405caabc"
+        },
+        {
+            "type": "file",
+            "name": "about_images_background/photo_2026-05-08_17-19-13.jpg",
+            "size": 182845,
+            "hash": "82781fcb687db5a67c95af2fef59bf707335f853a3a0391261f2518abe12104b"
+        },
+        {
+            "type": "file",
+            "name": "about_images_background/photo_2026-05-08_17-19-16.jpg",
+            "size": 136010,
+            "hash": "4a87615319f16826ce5712758e17b6b3b6bdf5134864684fb04197ed699a0abc"
+        },
+        {
+            "type": "file",
+            "name": "about_images_background/photo_2026-05-08_17-19-18.jpg",
+            "size": 179364,
+            "hash": "bf8ea77c2db20205523f908c2b07357eb8ca49979c7b7522f89de9c6978296b7"
+        },
+        {
+            "type": "file",
+            "name": "about_images_background/photo_2026-05-08_17-19-20.jpg",
+            "size": 306058,
+            "hash": "6ce54552b5bf5073b4f473ace0b8237a64f373e1ec6eb22ff7431ef19b160f4c"
+        },
+        {
+            "type": "file",
+            "name": "about_images_background/photo_2026-05-08_17-19-22.jpg",
+            "size": 238289,
+            "hash": "8216b10ecb381fff0c5c29a1c1ce9419b3aec50bd4352d7f9c9507834410c43a"
+        },
+        {
+            "type": "file",
+            "name": "about_images_background/photo_2026-05-08_17-19-24.jpg",
+            "size": 94473,
+            "hash": "a99943c12cd844098377d10cf994e70a629a0db4892a93277143f4a5970f76e8"
+        },
+        {
+            "type": "file",
+            "name": "about_images_background/photo_2026-05-08_17-19-27.jpg",
+            "size": 142423,
+            "hash": "1f126860d52f9c74ac7adc6f72710fe1e0cb79a28d68c00e2ec4108cc56cbd95"
+        },
+        {
+            "type": "file",
+            "name": "css/style.css",
+            "size": 59858,
+            "hash": "717ea3b2e37f680dcab1c83968ac64672b7afc6b085679a900e1912614b57c3e"
+        },
+        {
+            "type": "file",
+            "name": "fonts/SimpleMonologue.ttf",
+            "size": 11520,
+            "hash": "97a6d27f3f89dc124728010ef9875a619a526e5f2288cb9e8b0032ea5a2ced79"
+        },
+        {
+            "type": "file",
+            "name": "fonts/Sleeping.otf",
+            "size": 13744,
+            "hash": "af63dda7890798c486fcb1300d4b43e85b0e0b66bc3d46d0be6033a9017db60c"
+        },
+        {
+            "type": "file",
+            "name": "images/Alaska.jpg",
+            "size": 134005,
+            "hash": "7d98cefd1724204801882b7c1a01164d220bbcbc6dbdc9155145a2006014d408"
+        },
+        {
+            "type": "file",
+            "name": "images/Alaska2.jpg",
+            "size": 162802,
+            "hash": "5474bddb7391d49646e7e394c1f3cedf76f30b7d75eaa1d18a78e1c96d7e189a"
+        },
+        {
+            "type": "file",
+            "name": "images/Hofmannita.jpg",
+            "size": 135622,
+            "hash": "057e9c40fcdf0a5da8b91d16c8882037670ef311681aae48e27501636d12415c"
+        },
+        {
+            "type": "file",
+            "name": "images/Hofmannita2.jpg",
+            "size": 125629,
+            "hash": "372ebb1e0df9730d422466fab2fa5bd1279aea8fbee25dca1de865345f130234"
+        },
+        {
+            "type": "folder",
+            "name": "images/arhiv"
+        },
+        {
+            "type": "file",
+            "name": "images/base.jpg",
+            "size": 43630,
+            "hash": "fa3d8cd6ccbb85028cc1d08925a854bd600894bad7d1df794da0ab68c74879f4"
+        },
+        {
+            "type": "file",
+            "name": "images/base2.jpg",
+            "size": 106957,
+            "hash": "0999d93c8422fd39f43530adaf80dc6941d87573b809c03c06d8e18c35ea4383"
+        },
+        {
+            "type": "file",
+            "name": "images/base3.jpg",
+            "size": 119087,
+            "hash": "171f6210eb793ff31fd90501125328f056a96fe65c441006d241e58fe37cba04"
+        },
+        {
+            "type": "file",
+            "name": "images/basis.jpg",
+            "size": 62392,
+            "hash": "94a2d17f24c2d34a5432a53582180600e7d6918291a3f5754ca3ac8cefc595c3"
+        },
+        {
+            "type": "file",
+            "name": "images/basis2.jpg",
+            "size": 114245,
+            "hash": "f5530d912ff6c5c4f3b4532d49df0e7540102134fd06ba2172582c6ffcafdf39"
+        },
+        {
+            "type": "file",
+            "name": "images/gloom.jpg",
+            "size": 58245,
+            "hash": "ece3739a514ef04db91c2f51c4c8bd4cdadeddd5d4a525d27a6ee23d1bd061b2"
+        },
+        {
+            "type": "file",
+            "name": "images/gloom2.jpg",
+            "size": 120024,
+            "hash": "5370a05ff2907f7bdbf8f83a9f48b5240e151c445ae23a4d010689523eba6f00"
+        },
+        {
+            "type": "file",
+            "name": "images/gloomy snowfall.jpg",
+            "size": 200426,
+            "hash": "43a6b463098d99770e934c354e9232f5fc2c95dd1c5ea07090415561e80760f4"
+        },
+        {
+            "type": "file",
+            "name": "images/gloomy snowfall2.jpg",
+            "size": 129060,
+            "hash": "51009e5f963481bc9ccf4e129025797beb8e8085716e895481c0e422b76957eb"
+        },
+        {
+            "type": "file",
+            "name": "images/kovsemrubashkam.jpg",
+            "size": 75239,
+            "hash": "34bce26700954f13c3070fa1a9331febd2848b4417bbec11f81f613def3d0814"
+        },
+        {
+            "type": "file",
+            "name": "images/kromerubashek.jpg",
+            "size": 99957,
+            "hash": "7f845409c52a86b30a5c0cc94b20b0f94ffda512d2f4f1f74affc54becb16832"
+        },
+        {
+            "type": "file",
+            "name": "images/sleeping beauty.jpg",
+            "size": 51928,
+            "hash": "a0f436dcc80f15493a495a2084108e5b31f10ca28bfea8c467a45b6d67007f18"
+        },
+        {
+            "type": "file",
+            "name": "images/sleeping beauty2.jpg",
+            "size": 123665,
+            "hash": "340fe7e6d201354f6379d3bc407a30e4b96106cac9edbda4d1d18b46160578bb"
+        },
+        {
+            "type": "file",
+            "name": "images/smiles.jpg",
+            "size": 128908,
+            "hash": "931f8cd92681a863716b1011984af49112af4a2ed5f33d28bcfaebabf01568e5"
+        },
+        {
+            "type": "file",
+            "name": "images/smiles2.jpg",
+            "size": 141450,
+            "hash": "c30575160cdc282de58ba9254198f2a6cd66cb22bbe140a2d6d5c40fdc535c06"
+        },
+        {
+            "type": "file",
+            "name": "images/tangled headphones.jpg",
+            "size": 57611,
+            "hash": "d5d67fdf12ec6019b1fa966eb1f6bbc03c002c374ac159fb4ebc7b9e3a651ddd"
+        },
+        {
+            "type": "file",
+            "name": "images/tangled headphones2.jpg",
+            "size": 166333,
+            "hash": "744e18e6c7e620ee0bb088045d27757d1578e7f96926a1c6f5e94e9c7265421e"
+        },
+        {
+            "type": "file",
+            "name": "images/way-out.jpg",
+            "size": 49231,
+            "hash": "76a6a24e6ed2fa1b9ef1e90839fe588f988ec722988eb31ed2d58c3a6827b505"
+        },
+        {
+            "type": "file",
+            "name": "images/way-outV2.jpg",
+            "size": 55352,
+            "hash": "9a09250e725b81bf83b138305fb01319b63f317315e20f3f887417922f6ada96"
+        },
+        {
+            "type": "file",
+            "name": "images/way-out2.jpg",
+            "size": 133994,
+            "hash": "444ee8eb497fffa8142b06c0e4c2815fa2db5876bc382e3eb5464d7bf8305bcf"
+        },
+        {
+            "type": "file",
+            "name": "images/way-outV22.jpg",
+            "size": 141739,
+            "hash": "05b7ae096aab3a875edb75d2b5d9b654f426932bb4e2e9e82fce12f27fef98a1"
+        },
+        {
+            "type": "file",
+            "name": "images/«delicacy».jpg",
+            "size": 169974,
+            "hash": "91f57bd387b582e5c11e2240a94ec0fc533a017fe9c047a63f392318cd39e6e3"
+        },
+        {
+            "type": "file",
+            "name": "images/«delicacy»2.jpg",
+            "size": 115046,
+            "hash": "134c6bae482651b03fe1a1261d9a54024c228307a4ddf8ee387d92861c26ce87"
+        },
+        {
+            "type": "file",
+            "name": "images/«it's not D&G».jpg",
+            "size": 191177,
+            "hash": "1a96d70bcbe393ed967cd3112dce753c04509f08ff12278ac8abe658e0fa1d26"
+        },
+        {
+            "type": "file",
+            "name": "images/«it's not D&G»2.jpg",
+            "size": 120039,
+            "hash": "8b50d10389bbc2a0bc2f45f8baeb66677198c1593cf3de526d843b9179873300"
+        },
+        {
+            "type": "file",
+            "name": "images/«nothing extra».jpg",
+            "size": 126935,
+            "hash": "f47ad23b5405fe504568ab19a67f81475a68ba893fea9c0125f6d6065de24289"
+        },
+        {
+            "type": "file",
+            "name": "images/«nothing extra»2.jpg",
+            "size": 393050,
+            "hash": "6700a4675298a0f46164173ac1eb77ed4843a27c4094c94338d527a2d7d46ba7"
+        },
+        {
+            "type": "file",
+            "name": "images/«over-rotators».jpg",
+            "size": 97214,
+            "hash": "191aa0b9602e617f8b71499733fc7b29a499926b35afc2f26f422102e21934f0"
+        },
+        {
+            "type": "file",
+            "name": "images/«over-rotators»2.jpg",
+            "size": 434635,
+            "hash": "0e9d9796071a27564a39fdd219b66eab8019edc31dcb18bcc03effc5147fffac"
+        },
+        {
+            "type": "file",
+            "name": "images/«pleasant».jpg",
+            "size": 128767,
+            "hash": "dc981368cd0abdd543345237c36e4666dea4e9ed2ddf203f57d662bcc974de67"
+        },
+        {
+            "type": "file",
+            "name": "images/«pleasant»2.jpg",
+            "size": 226733,
+            "hash": "a518f7c7b0acedd64b220eb5ed9e000194b7b4cbd257207b0269486d506e2a28"
+        },
+        {
+            "type": "file",
+            "name": "images/Перчатки «Улыбнись!».jpg",
+            "size": 110670,
+            "hash": "847a9dee213dd15f3f740d982883918b89906851fe7d0db4aed3622b5eeb20ef"
+        },
+        {
+            "type": "file",
+            "name": "images/Перчатки «Улыбнись!»2.jpg",
+            "size": 136039,
+            "hash": "859bfe76a4f85e2d6cd92c525f1ed8fa81567581beb8bb8135019b1fdcb3a330"
+        },
+        {
+            "type": "file",
+            "name": "images/Улыбнись!.jpg",
+            "size": 101125,
+            "hash": "16185d839e002d0e34cfd01f17c2f970d455b573483cc1ec12f98f8576ca54ec"
+        },
+        {
+            "type": "file",
+            "name": "images/Улыбнись!2.jpg",
+            "size": 172182,
+            "hash": "011f1234817472019694716c2ea1d9416a9765fd1c44b298b6d38a2a00dcc279"
+        },
+        {
+            "type": "file",
+            "name": "images/Улыбнись!V2.jpg",
+            "size": 75804,
+            "hash": "b3d17a1ceb32e2ee2cbfe9342665827bc2e4f14088d50e5b99d5f40c01388016"
+        },
+        {
+            "type": "file",
+            "name": "images/Улыбнись!V22.jpg",
+            "size": 54794,
+            "hash": "c78455d350e31e3cc86293f7df3c9c2b22d0ffa87e033a2455d9268e8acb66b8"
+        },
+        {
+            "type": "file",
+            "name": "images/Улыбнись!ФУТБОЛКА.jpg",
+            "size": 122393,
+            "hash": "8014ccb89b3f3e8aeee7e1ce859af8bf727166d285f11ac1ac1e5bf0e0348e6e"
+        },
+        {
+            "type": "file",
+            "name": "images/Футболка«Улыбнись!V2».jpg",
+            "size": 72511,
+            "hash": "e76f73c0f0058714abd4d9135e0b20774afc61df57f8ed70a54a54c6c8328247"
+        },
+        {
+            "type": "file",
+            "name": "images/Футболка«Улыбнись!V2»2.jpg",
+            "size": 184175,
+            "hash": "feffdb1fab78116685cce47029d1c2e367627cc6b5dd16a6e0f6190fec5bfce1"
+        },
+        {
+            "type": "file",
+            "name": "images/Футболка«музыкальная декада».jpg",
+            "size": 122369,
+            "hash": "2b0b07863d75dbbc75e030da196744d729d75f0d2e991fe83618cbc35b7a745b"
+        },
+        {
+            "type": "file",
+            "name": "images/Футболка«музыкальная декада»2.jpg",
+            "size": 106418,
+            "hash": "83feb21554f424a7165a9fb5234190c53e48b9c4ed296bd06511d83100845ade"
+        },
+        {
+            "type": "file",
+            "name": "images/Футболка«музыкальная декада»v2.jpg",
+            "size": 54715,
+            "hash": "65a5c75ea4add3c54c343ad15e759442829ae8ace5ff78e67e8d8c33e131e315"
+        },
+        {
+            "type": "file",
+            "name": "images/Футболка«музыкальная декада»черная.jpg",
+            "size": 47655,
+            "hash": "240898214b772463dd2600d8bd76649f62061d9dff3b5e835c67ae55fd136cba"
+        },
+        {
+            "type": "file",
+            "name": "images/музыкальная декада.jpg",
+            "size": 105995,
+            "hash": "ad3aab76553a4921ee6d3a8994df47c0851c2ad550e11b24be7a321fc8c49776"
+        },
+        {
+            "type": "file",
+            "name": "images/музыкальная декада2.jpg",
+            "size": 134582,
+            "hash": "fc5d86ed8f0daebc35564f60894bec160e6ddf52ac66d3b1e89a9d6448970522"
+        },
+        {
+            "type": "file",
+            "name": "js/main.js",
+            "size": 11785,
+            "hash": "d0698ba55b4686efc8afed84e31dfc51bf3da1967aed9bd15db7da3dc39b3891"
+        },
+        {
+            "type": "file",
+            "name": "js/products.js",
+            "size": 13437,
+            "hash": "54d465e1b15a01950caec03c3a50b438f90745b3366cf027c6f67040982d4888"
+        },
+        {
+            "type": "file",
+            "name": "simple-monologue-font/info.txt",
+            "size": 77,
+            "hash": "1b67ad1728cc0fb96a9c98e7a768282bb5e30812160d1dcfd349d738fbbca885"
+        },
+        {
+            "type": "file",
+            "name": "simple-monologue-font/SimpleMonologueDemoRegular-qVq0.ttf",
+            "size": 11520,
+            "hash": "97a6d27f3f89dc124728010ef9875a619a526e5f2288cb9e8b0032ea5a2ced79"
+        },
+        {
+            "type": "file",
+            "name": "images/arhiv/1.jpg",
+            "size": 103205,
+            "hash": "755cbd7a6e66e388153258202fa7c6af08a614abbc53901d351e0f33829df941"
+        },
+        {
+            "type": "file",
+            "name": "images/arhiv/10.jpg",
+            "size": 170266,
+            "hash": "383f4870848764e17b72dfe9df40c2a69593c994e519b47245f5a433a82a9890"
+        },
+        {
+            "type": "file",
+            "name": "images/arhiv/11.jpg",
+            "size": 291995,
+            "hash": "010c508e74ed4e9775eefa23358c98e4adfe1d80393bfc9c3057207c4bbecaf0"
+        },
+        {
+            "type": "file",
+            "name": "images/arhiv/12.jpg",
+            "size": 39217,
+            "hash": "d6299c1b10406b565d8d54c8442288a4670874a9adcbcf8fc356dcd712f5aa44"
+        },
+        {
+            "type": "file",
+            "name": "images/arhiv/13.jpg",
+            "size": 68758,
+            "hash": "3de47826e5323acb156f5080aab37cd2ec99845f01862a3dcea2b5ba6741967f"
+        },
+        {
+            "type": "file",
+            "name": "images/arhiv/14.jpg",
+            "size": 97940,
+            "hash": "0b9ea0ac77c9b8035b2aac4dc74bf109fe8ea56e299fcadf5b19623588f3dd8e"
+        },
+        {
+            "type": "file",
+            "name": "images/arhiv/15.jpg",
+            "size": 238511,
+            "hash": "cb26e9a4d29e25edd24f4a533e9119b2c1d35ae952f6de2bfcf385900d84537c"
+        },
+        {
+            "type": "file",
+            "name": "images/arhiv/16.jpg",
+            "size": 59960,
+            "hash": "5f7295f8495c9f5bebb2c53907b2eea412fd6bdd7dc65bd98455716f13159e70"
+        },
+        {
+            "type": "file",
+            "name": "images/arhiv/17.jpg",
+            "size": 305407,
+            "hash": "3fac753faf15e05d5e97bacd8eb06eb18eb6103fa20517b50cca4a277a15731e"
+        },
+        {
+            "type": "file",
+            "name": "images/arhiv/18.jpg",
+            "size": 106946,
+            "hash": "5b59a25d1a0ce6ef6b64b1092c146ccb067a42e46fcddd7b2ba8410b75ab2ce6"
+        },
+        {
+            "type": "file",
+            "name": "images/arhiv/19.jpg",
+            "size": 327177,
+            "hash": "22ce6587749670cb2dac514c0ae0505bb7af6b9471fe8bba8b68f999b144589a"
+        },
+        {
+            "type": "file",
+            "name": "images/arhiv/2.jpg",
+            "size": 90527,
+            "hash": "29c6195839da7e74335b5c38003a643c3d0cf4806e4211336c328f5a060452fa"
+        },
+        {
+            "type": "file",
+            "name": "images/arhiv/20.jpg",
+            "size": 349532,
+            "hash": "cfecd7e41e67b67ab80573f48d6c810a9c373321023123a736fdbf0ea461a730"
+        },
+        {
+            "type": "file",
+            "name": "images/arhiv/3.jpg",
+            "size": 60534,
+            "hash": "de115f49c52ab62c997844277a3e3ff2b7aad3b14fdc008b928558e9509fc9de"
+        },
+        {
+            "type": "file",
+            "name": "images/arhiv/4.jpg",
+            "size": 67304,
+            "hash": "049a744239d0e43681e8c063a686b359e20b4a8ddd72f683b7ba8d2b24c8282e"
+        },
+        {
+            "type": "file",
+            "name": "images/arhiv/5.jpg",
+            "size": 321239,
+            "hash": "6b416f001be52599b01a93c0364653207c76a8c36feb7ca35a5495e3d58ed6f2"
+        },
+        {
+            "type": "file",
+            "name": "images/arhiv/6.jpg",
+            "size": 232398,
+            "hash": "dbd579123fdf836c1cf09946e936eaf8432a537b6eb025af1a92d6a895e0cc9b"
+        },
+        {
+            "type": "file",
+            "name": "images/arhiv/7.jpg",
+            "size": 100829,
+            "hash": "ed8643385d771243356e105f185145e148829c640855776e03a02d2418f630e4"
+        },
+        {
+            "type": "file",
+            "name": "images/arhiv/8.jpg",
+            "size": 194562,
+            "hash": "07610222c3dbe9d835777f208509cf6fa3468a7bbc4eab7cd0a44fb5aaa168ea"
+        },
+        {
+            "type": "file",
+            "name": "images/arhiv/9.jpg",
+            "size": 149459,
+            "hash": "1b2c2d171cd80150bbf17185bd1b8a7c5805bef13d8881ed9877ff7f78e4546c"
+        }
+    ]
+}
